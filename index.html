@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="SUSÉ — BY SUSMITA JHA. An independent, luxury Marvel-inspired streetwear and collectibles destination crafted in obsidian, burgundy, silver, and ivory."
+  />
+  <title>SUSÉ — BY SUSMITA JHA | Luxury Streetwear &amp; Collectibles</title>
+
+  <!-- Premium Google Fonts with classic fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle cinematic film-grain texture overlay (non-interactive) -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ========================================================
+       1. SLIM ANNOUNCEMENT BAR
+       ======================================================== -->
+  <div class="announcement-bar" id="announcementBar" role="region" aria-label="Store announcements">
+    <div class="announcement-inner">
+      <p class="announcement-text" id="announcementText">
+        COMPLIMENTARY EXPRESS SHIPPING ON ORDERS ABOVE ₹2,999 &nbsp;·&nbsp; USE CODE <strong>SUSE15</strong> FOR 15% OFF
+      </p>
+      <button
+        class="announcement-close"
+        id="closeAnnouncement"
+        type="button"
+        aria-label="Dismiss announcement"
+      >
+        &times;
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       2. PREMIUM NAVIGATION BAR
+       ======================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Main navigation">
+      <!-- Mobile menu toggle -->
+      <button
+        class="icon-btn mobile-menu-btn"
+        id="mobileMenuBtn"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileNavDrawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="17" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <!-- Brand Wordmark -->
+      <a href="#home" class="brand-logo" aria-label="SUSÉ — BY SUSMITA JHA Home">
+        <span class="brand-logo-main">SUSÉ</span>
+        <span class="brand-logo-sub">BY SUSMITA JHA</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#shop" class="nav-link" role="menuitem">Shop</a></li>
+        <li role="none"><a href="#collections" class="nav-link" role="menuitem">Collections</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+      </ul>
+
+      <!-- Utility Actions: Search, Wishlist, Cart -->
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="searchToggleBtn"
+          type="button"
+          aria-label="Search products"
+          aria-expanded="false"
+          aria-controls="searchOverlay"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+          <span class="action-label">Search</span>
+        </button>
+
+        <button
+          class="icon-btn"
+          id="wishlistToggleBtn"
+          type="button"
+          aria-label="Open wishlist"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 20.5s-7.5-4.7-9.2-9.2A5.1 5.1 0 0 1 12 7a5.1 5.1 0 0 1 9.2 4.3c-1.7 4.5-9.2 9.2-9.2 9.2Z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistBadge">0</span>
+        </button>
+
+        <button
+          class="icon-btn cart-trigger"
+          id="cartToggleBtn"
+          type="button"
+          aria-label="Open shopping cart"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 8h12l1.2 12H4.8L6 8Z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="action-label">Cart</span>
+          <span class="badge-count" id="cartBadge">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Slide-down Live Search Overlay -->
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+      <div class="container search-overlay-inner">
+        <div class="search-input-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search hoodies, figures, Spider-Man, Wanda, totes..."
+            autocomplete="off"
+          />
+          <button type="button" class="search-close" id="searchCloseBtn" aria-label="Close search">
+            &times;
+          </button>
+        </div>
+        <div class="search-quick-tags">
+          <span>Popular:</span>
+          <button type="button" class="quick-tag" data-query="Hoodie">Hoodies</button>
+          <button type="button" class="quick-tag" data-query="Iron Man">Iron Man</button>
+          <button type="button" class="quick-tag" data-query="Collectibles">Collectibles</button>
+          <button type="button" class="quick-tag" data-query="Wanda">Wanda</button>
+          <button type="button" class="quick-tag" data-query="Bottle">Bottle</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true" aria-label="Mobile menu">
+    <div class="drawer-header">
+      <span class="brand-logo-main">SUSÉ</span>
+      <button type="button" class="drawer-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">Home</a></li>
+      <li><a href="#categories" class="mobile-nav-link">Shop by Category</a></li>
+      <li><a href="#shop" class="mobile-nav-link">Trending Now</a></li>
+      <li><a href="#collections" class="mobile-nav-link">Shop by Character</a></li>
+      <li><a href="#collectors-vault" class="mobile-nav-link">Collector's Vault</a></li>
+      <li><a href="#about" class="mobile-nav-link">About SUSÉ</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <p>Independent luxury fan-merchandise concept crafted in India.</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ========================================================
+         3. LARGE CINEMATIC HERO SECTION
+         ======================================================== -->
+    <section class="hero" id="home" aria-label="Hero showcase">
+      <div class="hero-media">
+        <img
+          src="assets/hero-banner.jpg"
+          alt="SUSÉ heavyweight obsidian hoodie editorial campaign"
+          class="hero-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow hero-animate">Season 01 &nbsp;·&nbsp; By Susmita Jha</p>
+        <div class="hero-title-wrap hero-animate">
+          <h1 class="hero-title" data-text="SUIT UP.&#10;STAND OUT.&#10;ASSEMBLE.">
+            <span class="hero-line">SUIT UP.</span>
+            <span class="hero-line">STAND OUT.</span>
+            <span class="hero-line">ASSEMBLE.</span>
+          </h1>
+          <!-- Subtle animated metallic sheen sweep masked inside the exact same letter shapes -->
+          <span class="hero-title-sheen" aria-hidden="true">
+            <span class="hero-line">SUIT UP.</span>
+            <span class="hero-line">STAND OUT.</span>
+            <span class="hero-line">ASSEMBLE.</span>
+          </span>
+        </div>
+        <p class="hero-tagline hero-animate">Great power. Greater style.</p>
+        <p class="hero-description hero-animate">
+          Sculpted heavyweight streetwear, minimalist artifacts, and limited-run collectibles inspired by iconic mythic worlds. Designed for those who wear power quietly.
+        </p>
+        <div class="hero-cta-group hero-animate">
+          <a href="#shop" class="btn btn-primary hero-cta-btn">
+            <span>Explore the Universe</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="13 6 19 12 13 18"></polyline>
+            </svg>
+          </a>
+          <a href="#collectors-vault" class="btn btn-outline">Explore Vault</a>
+        </div>
+
+        <div class="hero-meta hero-animate">
+          <div>
+            <strong>12</strong>
+            <span>Curated Pieces</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div>
+            <strong>420 GSM</strong>
+            <span>Heavyweight Cotton</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div>
+            <strong>PAN-INDIA</strong>
+            <span>Insured Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#categories" class="scroll-indicator" aria-label="Scroll to categories">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+    
+<!-- PICK YOUR OBSSESION -->
+<section class="universe-section" id="categories">
+  <div class="container">
+
+    <div class="section-heading">
+      <p class="eyebrow">ONE UNIVERSE. COUNTLESS LEGENDS.</p>
+      <h2>PICK YOUR <span>OBSSESION</span></h2>
+      <p>Find your heroes. Discover your world. Wear your fandom.</p>
+    </div>
+
+    <div class="universe-grid">
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/avengers.jpg" alt="The Avengers">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>01 / EARTH'S MIGHTIEST HEROES</span>
+          <h3>THE AVENGERS</h3>
+          <p>Whatever it takes.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/guardians.jpg" alt="Guardians of the Galaxy">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>02 / COSMIC MISFITS</span>
+          <h3>GUARDIANS OF THE GALAXY</h3>
+          <p>We are Groot.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/xmen.jpg" alt="X-Men">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>03 / THE MUTANT ERA</span>
+          <h3>X-MEN</h3>
+          <p>Born different. Built extraordinary.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/eternals.jpg" alt="The Eternals">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>04 / ANCIENT LEGACIES</span>
+          <h3>THE ETERNALS</h3>
+          <p>Legends beyond time.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/thunderbolts.jpg" alt="Thunderbolts">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>05 / THE UNEXPECTED</span>
+          <h3>THUNDERBOLTS*</h3>
+          <p>Not exactly the good guys.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/fantastic-four.jpg" alt="Fantastic Four">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>06 / THE FIRST FAMILY</span>
+          <h3>FANTASTIC FOUR</h3>
+          <p>Four heroes. One extraordinary family.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/spider-verse.jpg" alt="Spider-Verse">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>07 / ACROSS THE MULTIVERSE</span>
+          <h3>SPIDER-VERSE</h3>
+          <p>Anyone can wear the mask.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/wakanda.jpg" alt="Wakanda">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>08 / THE WAKANDAN LEGACY</span>
+          <h3>WAKANDA</h3>
+          <p>Wakanda forever.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/multiverse.jpg" alt="Marvel Multiverse">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>09 / BEYOND REALITY</span>
+          <h3>THE MULTIVERSE</h3>
+          <p>Every universe has a story.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+          </div>
+      </a>
+
+      <!-- PASTE DOCTOR DOOM AND SECRET WARS HERE -->
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/doctor-doom.jpg" alt="Doctor Doom">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>THE SUPREME RULER OF LATVERIA</span>
+          <h3>DOCTOR DOOM</h3>
+          <p>ALL HAIL DOOM.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+      <a href="#shop" class="universe-card">
+        <img src="assets/secret-wars.jpg" alt="Marvel Secret Wars">
+        <div class="universe-overlay"></div>
+        <div class="universe-info">
+          <span>THE MULTIVERSE COLLIDES</span>
+          <h3>SECRET WARS</h3>
+          <p>EVERY WORLD. ONE BATTLE.</p>
+          <span class="universe-link">ENTER UNIVERSE ↗</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- CHARACTER COLLECTIONS -->
+<section class="character-section" id="characters">
+  <div class="container">
+
+    <div class="section-heading">
+      <p class="eyebrow">THE LEGENDS BEHIND THE UNIVERSE</p>
+      <h2>EXPLORE THE <span>LEGENDS</span></h2>
+      <p>Pick your icon. Own your fandom.</p>
+    </div>
+
+    <div class="character-grid">
+
+      <a href="#shop" class="character-card">
+        <div class="character-image">
+          <img src="assets/ironman-jpg.jpeg" alt="Iron Man">
+        </div>
+        <div class="character-info">
+          <span>GENIUS. BILLIONAIRE. AVENGER.</span>
+          <h3>IRON MAN</h3>
+          <p>EXPLORE COLLECTION ↗</p>
+        </div>
+      </a>
+
+      <a href="#shop" class="character-card">
+        <div class="character-image">
+          <img src="assets/captain america-jpg.jpeg" alt="Captain America">
+        </div>
+        <div class="character-info">
+          <span>THE FIRST AVENGER</span>
+          <h3>CAPTAIN AMERICA</h3>
+          <p>EXPLORE COLLECTION ↗</p>
+        </div>
+      </a>
+
+      <a href="#shop" class="character-card">
+        <div class="character-image">
+          <img src="assets/thor.jpg" alt="Thor">
+        </div>
+        <div class="character-info">
+          <span>GOD OF THUNDER</span>
+          <h3>THOR</h3>
+          <p>EXPLORE COLLECTION ↗</p>
+        </div>
+      </a>
+
+      <a href="#shop" class="character-card">
+        <div class="character-image">
+          <img src="assets/hulk-jpg.jpeg" alt="Hulk">
+        </div>
+        <div class="character-info">
+          <span>THE STRONGEST AVENGER</span>
+          <h3>HULK</h3>
+          <p>EXPLORE COLLECTION ↗</p>
+        </div>
+      </a>
+
+      <a href="#shop" class="character-card">
+        <div class="character-image">
+          <img src="assets/blackwidow-jpg.jpeg" alt="Black Widow">
+        </div>
+        <div class="character-info">
+          <span>MASTER ASSASSIN</span>
+          <h3>BLACK WIDOW</h3>
+          <p>EXPLORE COLLECTION ↗</p>
+        </div>
+      </a>
+
+      <a href="#shop" class="character-card">
+        <div class="character-image">
+          <img src="assets/hawkeye.jpeg" alt="Hawkeye">
+        </div>
+        <div class="character-info">
+          <span>THE PERFECT SHOT</span>
+          <h3>HAWKEYE</h3>
+          <p>EXPLORE COLLECTION ↗</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- THE MERCH VAULT -->
+<section class="merch-section" id="shop">
+  <div class="container">
+
+    <div class="section-heading">
+      <p class="eyebrow">YOUR FANDOM. YOUR ARMOUR.</p>
+      <h2>THE <span>MERCH VAULT</span></h2>
+      <p>From everyday essentials to collectibles worth showing off.</p>
+    </div>
+
+    <div class="merch-grid">
+
+      <a href="#products" class="merch-card">
+  <img src="https://i.pinimg.com/originals/30/10/ab/3010ab47921a3a639a04e9e07a327516.jpg" alt="Marvel character graphic hoodies">
+        <div class="merch-info">
+          <span>01 / STREETWEAR</span>
+          <h3>HOODIES & SWEATSHIRTS</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+      <a href="#products" class="merch-card">
+        <img src="https://i.pinimg.com/originals/13/38/6d/13386d7f502493ea6e0b1783ce31c063.jpg" alt="Marvel graphic tees and crop tops">
+        <div class="merch-info">
+          <span>02 / EVERYDAY ICONS</span>
+          <h3>TEES & CROP TOPS</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+      <a href="#products" class="merch-card">
+        <img src="https://i.pinimg.com/originals/63/49/a2/6349a2df579d148c0c69e151b64cbe14.jpg" alt="Marvel collectible action figures">
+        <div class="merch-info">
+          <span>03 / COLLECTOR'S EDITION</span>
+          <h3>ACTION FIGURES</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+      <a href="#products" class="merch-card">
+        <img src="https://i.ebayimg.com/images/g/i6cAAeSwL9lo~g1W/s-l1200.webp" alt="Marvel themed bags and backpacks">
+        <div class="merch-info">
+          <span>04 / CARRY YOUR UNIVERSE</span>
+          <h3>TOTES & BACKPACKS</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+      <a href="#products" class="merch-card">
+        <img src="https://i.pinimg.com/originals/ed/cd/68/edcd68cec31a05ae45d90dd1ad933e19.jpg" alt="Marvel phone cases and accessories">
+        <div class="merch-info">
+          <span>05 / THE LITTLE DETAILS</span>
+          <h3>PHONE CASES & ACCESSORIES</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+      <a href="#products" class="merch-card">
+        <img src="https://i.pinimg.com/originals/e7/9b/ba/e79bba91349ba0a355ec4247a6d3c038.jpg" alt="Marvel posters and wall art">
+        <div class="merch-info">
+          <span>06 / OWN YOUR WALL</span>
+          <h3>POSTERS & WALL ART</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+      <a href="#products" class="merch-card">
+        
+        <div class="merch-info">
+          <span>07 / EVERYDAY FANDOM</span>
+          <h3>BOTTLES, MUGS & MORE</h3>
+          <p>EXPLORE ↗</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- ========================================================
+         4. SHOP BY CATEGORY
+         ======================================================== -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Curated Departments</p>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <p class="section-subtitle">
+            From heavyweight silhouettes to museum-grade desk artifacts — click any category to explore matching releases.
+          </p>
+        </div>
+
+        <div class="category-grid reveal">
+          <button type="button" class="category-card category-card-featured" data-filter-category="Apparel">
+            <img src="assets/cat-apparel.jpg" alt="SUSÉ Apparel — Heavyweight Hoodies and T-shirts" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">3 Pieces</span>
+              <h3>Apparel</h3>
+              <p>Hoodies &amp; Heavyweight Tees</p>
+              <span class="category-link">Explore &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-filter-category="Bags">
+            <img src="assets/prod-vault-box.jpg" alt="SUSÉ Bags — Collector Cases &amp; Carry" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">1 Piece</span>
+              <h3>Bags</h3>
+              <p>Velvet Vault Cases &amp; Carry</p>
+              <span class="category-link">Explore &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-filter-category="Collectibles">
+            <img src="assets/prod-figure-sentinel.jpg" alt="SUSÉ Collectibles — Figures, Busts &amp; Posters" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">4 Pieces</span>
+              <h3>Collectibles</h3>
+              <p>Figures, Busts &amp; Prints</p>
+              <span class="category-link">Explore &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-filter-category="Accessories">
+            <img src="assets/prod-keychain-crest.jpg" alt="SUSÉ Accessories — Keychains &amp; Straps" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">2 Pieces</span>
+              <h3>Accessories</h3>
+              <p>Keychains &amp; Woven Straps</p>
+              <span class="category-link">Explore &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-filter-category="Lifestyle">
+            <img src="assets/prod-bottle-forge.jpg" alt="SUSÉ Lifestyle — Bottles &amp; Flasks" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">2 Pieces</span>
+              <h3>Lifestyle</h3>
+              <p>Insulated Bottles &amp; Flasks</p>
+              <span class="category-link">Explore &rarr;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         5. TRENDING NOW (FILTERABLE PRODUCT CATALOG)
+         ======================================================== -->
+    <section class="section section-secondary" id="shop">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Signature Releases</p>
+            <h2 class="section-title">Trending Now</h2>
+          </div>
+          <p class="section-subtitle">
+            Crafted in small drops with architectural cuts, deep obsidian dyes, and brushed metallic details.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs & Sorting Controls -->
+        <div class="catalog-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter products by category">
+            <button type="button" class="filter-tab active" data-category="All" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-category="Apparel" role="tab" aria-selected="false">Apparel</button>
+            <button type="button" class="filter-tab" data-category="Bags" role="tab" aria-selected="false">Bags</button>
+            <button type="button" class="filter-tab" data-category="Collectibles" role="tab" aria-selected="false">Collectibles</button>
+            <button type="button" class="filter-tab" data-category="Accessories" role="tab" aria-selected="false">Accessories</button>
+            <button type="button" class="filter-tab" data-category="Lifestyle" role="tab" aria-selected="false">Lifestyle</button>
+          </div>
+
+          <div class="catalog-meta-controls">
+            <span class="results-count" id="resultsCount">Showing 12 pieces</span>
+            <label class="sort-wrap" for="sortSelect">
+              <span class="sr-only">Sort products</span>
+              <select id="sortSelect" class="sort-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Active Filter Chips (shows when Character or Search filter is active) -->
+        <div class="active-filters" id="activeFilters" hidden></div>
+
+        <!-- Product Grid (rendered dynamically by script.js) -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         6. SHOP BY CHARACTER
+         ======================================================== -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Inspired Mythologies</p>
+            <h2 class="section-title">Shop by Character</h2>
+          </div>
+          <p class="section-subtitle">
+            Six distinct aesthetic capsules — reimagined through dark editorial minimalism, never loud prints.
+          </p>
+        </div>
+
+        <div class="character-grid reveal">
+          <!-- Spider-Man -->
+          <button type="button" class="character-card char-spider" data-filter-character="Spider-Man">
+            <div class="char-glow" aria-hidden="true"></div>
+            <svg class="char-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+              <polygon points="32,6 54,19 54,45 32,58 10,45 10,19"></polygon>
+              <line x1="32" y1="6" x2="32" y2="58"></line>
+              <line x1="10" y1="19" x2="54" y2="45"></line>
+              <line x1="54" y1="19" x2="10" y2="45"></line>
+              <polygon points="32,18 44,25 44,39 32,46 20,39 20,25"></polygon>
+            </svg>
+            <div class="char-info">
+              <span class="char-edition">Capsule 01</span>
+              <h3>Spider-Man</h3>
+              <p>Night-Weave &amp; Obsidian Utility</p>
+              <span class="char-cta">View Pieces &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Iron Man -->
+          <button type="button" class="character-card char-iron" data-filter-character="Iron Man">
+            <div class="char-glow" aria-hidden="true"></div>
+            <svg class="char-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+              <polygon points="32,8 52,20 44,54 20,54 12,20"></polygon>
+              <polygon points="32,20 42,27 32,44 22,27"></polygon>
+              <circle cx="32" cy="30" r="4"></circle>
+            </svg>
+            <div class="char-info">
+              <span class="char-edition">Capsule 02</span>
+              <h3>Iron Man</h3>
+              <p>Forged Armor &amp; Crimson Alloy</p>
+              <span class="char-cta">View Pieces &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Loki -->
+          <button type="button" class="character-card char-loki" data-filter-character="Loki">
+            <div class="char-glow" aria-hidden="true"></div>
+            <svg class="char-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M16 50 C14 28, 22 14, 32 24 C42 14, 50 28, 48 50"></path>
+              <path d="M12 22 C16 12, 26 8, 32 18 C38 8, 48 12, 52 22"></path>
+              <line x1="32" y1="24" x2="32" y2="54"></line>
+            </svg>
+            <div class="char-info">
+              <span class="char-edition">Capsule 03</span>
+              <h3>Loki</h3>
+              <p>Sovereign Crest &amp; Shadow Emerald</p>
+              <span class="char-cta">View Pieces &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Thor -->
+          <button type="button" class="character-card char-thor" data-filter-character="Thor">
+            <div class="char-glow" aria-hidden="true"></div>
+            <svg class="char-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+              <rect x="16" y="12" width="32" height="18" rx="2"></rect>
+              <line x1="32" y1="30" x2="32" y2="54"></line>
+              <polyline points="20,44 26,38 22,34"></polyline>
+              <polyline points="44,44 38,38 42,34"></polyline>
+              <line x1="22" y1="21" x2="42" y2="21"></line>
+            </svg>
+            <div class="char-info">
+              <span class="char-edition">Capsule 04</span>
+              <h3>Thor</h3>
+              <p>Storm Steel &amp; Heavy Canvas</p>
+              <span class="char-cta">View Pieces &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Wanda -->
+          <button type="button" class="character-card char-wanda" data-filter-character="Wanda">
+            <div class="char-glow" aria-hidden="true"></div>
+            <svg class="char-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M12 46 L20 20 L32 34 L44 20 L52 46"></path>
+              <polygon points="32,8 37,22 32,28 27,22"></polygon>
+              <circle cx="32" cy="46" r="6"></circle>
+            </svg>
+            <div class="char-info">
+              <span class="char-edition">Capsule 05</span>
+              <h3>Wanda</h3>
+              <p>Scarlet Chaos &amp; Eclipse Velvet</p>
+              <span class="char-cta">View Pieces &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Deadpool -->
+          <button type="button" class="character-card char-deadpool" data-filter-character="Deadpool">
+            <div class="char-glow" aria-hidden="true"></div>
+            <svg class="char-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+              <circle cx="32" cy="32" r="22"></circle>
+              <line x1="32" y1="10" x2="32" y2="54"></line>
+              <polygon points="18,28 27,24 26,35"></polygon>
+              <polygon points="46,28 37,24 38,35"></polygon>
+            </svg>
+            <div class="char-info">
+              <span class="char-edition">Capsule 06</span>
+              <h3>Deadpool</h3>
+              <p>Tactical Grip &amp; Matte Crimson</p>
+              <span class="char-cta">View Pieces &rarr;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         7. FEATURED COLLECTOR'S VAULT SECTION
+         ======================================================== -->
+    <section class="section section-secondary vault-section" id="collectors-vault">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Numbered Editions</p>
+            <h2 class="section-title">The Collector's Vault</h2>
+          </div>
+          <p class="section-subtitle">
+            Action figures, sculpted display busts, and museum-framed art prints produced in strictly limited runs.
+          </p>
+        </div>
+
+        <div class="vault-layout reveal">
+          <!-- Main Spotlight Collectible -->
+          <article class="vault-spotlight">
+            <div class="vault-spotlight-media">
+              <img src="assets/prod-figure-sentinel.jpg" alt="Obsidian Armor Collector Figure" loading="lazy" />
+              <span class="edition-pill">Edition 042 / 150</span>
+            </div>
+            <div class="vault-spotlight-body">
+              <p class="eyebrow">Flagship Artifact</p>
+              <h3>Obsidian Armor Collector Figure</h3>
+              <p>
+                Hand-finished in matte obsidian resin with subtle brushed crimson alloy highlights. Mounted on a weighted architectural pedestal built for centerpiece shelving.
+              </p>
+              <div class="vault-specs">
+                <div><span>Height</span><strong>12.5 in</strong></div>
+                <div><span>Material</span><strong>Polystone Resin</strong></div>
+                <div><span>Finish</span><strong>Matte / Metallic</strong></div>
+              </div>
+              <div class="vault-actions">
+                <span class="vault-price">₹7,999</span>
+                <button type="button" class="btn btn-primary" data-add-id="monolith-sentinel-fig">Add to Cart</button>
+                <button type="button" class="btn btn-outline" data-quickview-id="monolith-sentinel-fig">Inspect</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Stacked Collectibles -->
+          <div class="vault-side-grid">
+            <article class="vault-mini-card">
+              <img src="assets/prod-figure-closeup.jpg" alt="Vanguard Armored Bust Edition" loading="lazy" />
+              <div class="vault-mini-body">
+                <span class="edition-pill-inline">Limited 100 pcs</span>
+                <h4>Vanguard Armored Bust</h4>
+                <p>Matte-obsidian and crimson metallic collector display piece with numbered plaque.</p>
+                <div class="vault-mini-footer">
+                  <span class="vault-price-sm">₹9,499</span>
+                  <div class="mini-btn-group">
+                    <button type="button" class="text-btn" data-quickview-id="vanguard-bust-ltd">Quick View</button>
+                    <button type="button" class="text-btn text-btn-accent" data-add-id="vanguard-bust-ltd">Add +</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="vault-mini-card">
+              <img src="assets/prod-poster-eclipse.jpg" alt="Chaos Eclipse Framed Print" loading="lazy" />
+              <div class="vault-mini-body">
+                <span class="edition-pill-inline">Museum Matte 310 GSM</span>
+                <h4>Chaos Eclipse Framed Print</h4>
+                <p>Archival giclée art print in a brushed matte-black aluminum frame (A2).</p>
+                <div class="vault-mini-footer">
+                  <span class="vault-price-sm">₹2,499</span>
+                  <div class="mini-btn-group">
+                    <button type="button" class="text-btn" data-quickview-id="hex-eclipse-poster">Quick View</button>
+                    <button type="button" class="text-btn text-btn-accent" data-add-id="hex-eclipse-poster">Add +</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         8. PROMOTIONAL BANNER
+         ======================================================== -->
+    <section class="promo-banner reveal" id="about" aria-label="Collector vault promotion and brand philosophy">
+      <img src="assets/promo-banner.jpg" alt="SUSÉ Collector's presentation box with accessories" class="promo-bg" loading="lazy" />
+      <div class="promo-scrim" aria-hidden="true"></div>
+
+      <div class="container promo-content">
+        <p class="eyebrow">Private Vault Access &nbsp;·&nbsp; Drop 01</p>
+        <h2 class="promo-title">Crafted Like Couture.<br />Collected Like Art.</h2>
+        <p class="promo-copy">
+          SUSÉ — BY SUSMITA JHA is an independent design house translating iconic fandom storytelling into elevated, wearable luxury. Unlock <strong>15% off</strong> your first order today.
+        </p>
+        <div class="promo-actions">
+          <button type="button" class="btn btn-primary" id="copyCodeBtn" data-code="SUSE15">
+            <span>Copy Code: SUSE15</span>
+          </button>
+          <a href="#shop" class="btn btn-outline">Shop Now</a>
+        </div>
+        <p class="disclaimer-note">
+          Independent fan-merchandise concept — not affiliated with or endorsed by Marvel Studios or The Walt Disney Company.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         9. NEWSLETTER SUBSCRIPTION SECTION
+         ======================================================== -->
+    <section class="section newsletter-section">
+      <div class="container newsletter-inner reveal">
+        <p class="eyebrow">The Inner Circle</p>
+        <h2 class="newsletter-title">Early Access to Numbered Drops</h2>
+        <p class="newsletter-subtitle">
+          Join the private list for restock alerts, unreleased collector prototypes, and members-only invitations.
+        </p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletterEmail"
+            class="newsletter-input"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================
+       10. DETAILED FOOTER
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-logo-main">SUSÉ</span>
+          <span class="brand-logo-sub">BY SUSMITA JHA</span>
+        </a>
+        <p>
+          Dark, cinematic streetwear and numbered collectibles inspired by modern mythology. Designed independently with obsessive attention to form, weight, and finish.
+        </p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#newsletterForm" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle>
+            </svg>
+          </a>
+          <a href="#newsletterForm" class="social-link" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4l16 16M20 4L4 20"></path>
+            </svg>
+          </a>
+          <a href="#newsletterForm" class="social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="6" width="18" height="12" rx="3"></rect>
+              <polygon points="10,9.5 15.5,12 10,14.5" fill="currentColor" stroke="none"></polygon>
+            </svg>
+          </a>
+          <a href="#newsletterForm" class="social-link" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9.5 19l1.8-7.5M9.5 11.5c0-2.2 1.6-3.8 3.6-3.8 1.9 0 3.1 1.2 3.1 3 0 2.3-1.4 4.1-3.1 4.1-.9 0-1.5-.4-1.8-1"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop" data-footer-category="Apparel">Apparel</a></li>
+          <li><a href="#shop" data-footer-category="Bags">Bags &amp; Totes</a></li>
+          <li><a href="#shop" data-footer-category="Collectibles">Collectibles &amp; Prints</a></li>
+          <li><a href="#shop" data-footer-category="Accessories">Accessories</a></li>
+          <li><a href="#shop" data-footer-category="Lifestyle">Lifestyle</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Capsules</h4>
+        <ul>
+          <li><a href="#shop" data-footer-character="Spider-Man">Spider-Man</a></li>
+          <li><a href="#shop" data-footer-character="Iron Man">Iron Man</a></li>
+          <li><a href="#shop" data-footer-character="Loki">Loki</a></li>
+          <li><a href="#shop" data-footer-character="Thor">Thor</a></li>
+          <li><a href="#shop" data-footer-character="Wanda">Wanda</a></li>
+          <li><a href="#shop" data-footer-character="Deadpool">Deadpool</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Maison</h4>
+        <ul>
+          <li><a href="#about">Our Philosophy</a></li>
+          <li><a href="#collectors-vault">Collector's Vault</a></li>
+          <li><a href="#shop">New Releases</a></li>
+          <li><a href="#newsletterForm">Private List</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Client Care</h4>
+        <ul>
+          <li><a href="#about">Shipping &amp; Returns</a></li>
+          <li><a href="#about">Size Guide</a></li>
+          <li><a href="#about">Authenticity Guarantee</a></li>
+          <li><a href="#newsletterForm">care@suseatelier.in</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 SUSÉ — BY SUSMITA JHA. All rights reserved.</p>
+        <p class="footer-disclaimer">
+          Independent fan-merchandise concept store. Prices displayed in INR (₹).
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================
+       INTERACTIVE OVERLAYS: BACKDROP, CART, WISHLIST, QUICK VIEW
+       ======================================================== -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- Slide-over Shopping Cart Drawer -->
+  <aside class="side-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Bag</h3>
+        <span class="drawer-subtitle" id="cartDrawerCount">0 items</span>
+      </div>
+      <button type="button" class="drawer-close" id="cartCloseBtn" aria-label="Close shopping cart">&times;</button>
+    </div>
+
+    <div class="shipping-progress" id="shippingProgress">
+      <p id="shippingText">Add ₹2,999 more for complimentary express shipping.</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingBar"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="cartShipping">Calculated at ₹2,999 threshold</span>
+      </div>
+      <div class="summary-row summary-total">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+      <button type="button" class="clear-link" id="clearCartBtn">Clear Bag</button>
+    </div>
+  </aside>
+
+  <!-- Slide-over Wishlist Drawer -->
+  <aside class="side-drawer" id="wishlistDrawer" aria-hidden="true" aria-label="Wishlist">
+    <div class="drawer-header">
+      <div>
+        <h3>Wishlist</h3>
+        <span class="drawer-subtitle" id="wishlistDrawerCount">0 saved</span>
+      </div>
+      <button type="button" class="drawer-close" id="wishlistCloseBtn" aria-label="Close wishlist">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-wrapper" id="quickViewModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="qvTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="qvCloseBtn" aria-label="Close quick view">&times;</button>
+      <div class="modal-media">
+        <img id="qvImage" src="" alt="" />
+        <span class="product-badge modal-badge" id="qvBadge"></span>
+      </div>
+      <div class="modal-body">
+        <p class="qv-meta" id="qvMeta"></p>
+        <h3 class="qv-title" id="qvTitle"></h3>
+        <p class="qv-price" id="qvPrice"></p>
+        <p class="qv-description" id="qvDescription"></p>
+        <div class="qv-spec-list" id="qvSpecs"></div>
+
+        <!-- Size selector (shown only for Apparel) -->
+        <div class="qv-option-group" id="qvSizeGroup">
+          <span class="option-label">Select Size</span>
+          <div class="size-selector" id="qvSizeOptions"></div>
+        </div>
+
+        <div class="qv-option-group">
+          <span class="option-label">Quantity</span>
+          <div class="qty-control modal-qty">
+            <button type="button" class="qty-btn" id="qvQtyMinus" aria-label="Decrease quantity">&minus;</button>
+            <span id="qvQtyValue">1</span>
+            <button type="button" class="qty-btn" id="qvQtyPlus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary btn-full" id="qvAddToCartBtn">Add to Cart</button>
+          <button type="button" class="btn btn-outline icon-only-btn" id="qvWishlistBtn" aria-label="Toggle wishlist">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 20.5s-7.5-4.7-9.2-9.2A5.1 5.1 0 0 1 12 7a5.1 5.1 0 0 1 9.2 4.3c-1.7 4.5-9.2 9.2-9.2 9.2Z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
